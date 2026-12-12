@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article below."
+title: "Gravity-Based Betweenness Centrality (GBC): code and data"
+authors:
+  - family-names: Wang
+    given-names: Linghao
+    affiliation: "Department of Architecture, National University of Singapore"
+  - family-names: Wang
+    given-names: Gaoyuan
+    affiliation: "School of Architecture and Planning, Hunan University"
+  - family-names: Liu
+    given-names: Ziyu
+    affiliation: "School of Architecture, Southeast University"
+  - family-names: Ma
+    given-names: Rui
+    affiliation: "School of Management, Zhengzhou University"
+license: MIT
+keywords:
+  - urban activity
+  - social media data
+  - street network analysis
+  - gravity model
+  - betweenness centrality
+  - explainable machine learning
+preferred-citation:
+  type: article
+  title: "Exploring urban activity intensity with Gravity-Based Betweenness Centrality and social media evaluation: A case study of Beijing"
+  authors:
+    - family-names: Wang
+      given-names: Linghao
+    - family-names: Wang
+      given-names: Gaoyuan
+    - family-names: Liu
+      given-names: Ziyu
+    - family-names: Ma
+      given-names: Rui
+  journal: "Sustainable Cities and Society"
+  volume: 134
+  start: 106898
+  year: 2025
+  doi: "10.1016/j.scs.2025.106898"

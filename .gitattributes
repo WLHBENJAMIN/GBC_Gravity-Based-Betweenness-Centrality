@@ -1,0 +1,8 @@
+# Keep binary GIS, archive and image files untouched
+*.gpkg binary
+*.shp binary
+*.shx binary
+*.dbf binary
+*.zip binary
+*.jpg binary
+*.png binary
