@@ -297,7 +297,7 @@ Other Random Forest hyper-parameters are scikit-learn defaults. Results can diff
 ### Repository layout
 
 ```
-Gravity-Based-Betweenness-Centrality/
+GBC_Gravity-Based-Betweenness-Centrality/
 ├── codes/             12 notebooks, 5 Python modules and the SHAP tables (run notebooks from this folder)
 ├── data/              Shapefiles, GeoPackages and CSV tables (see data/README.md)
 ├── figures/           Figures of the paper shown in this README
@@ -310,8 +310,8 @@ Gravity-Based-Betweenness-Centrality/
 ### Installation
 
 ```bash
-git clone https://github.com/WLHBENJAMIN/Gravity-Based-Betweenness-Centrality.git
-cd Gravity-Based-Betweenness-Centrality
+git clone https://github.com/WLHBENJAMIN/GBC_Gravity-Based-Betweenness-Centrality.git
+cd GBC_Gravity-Based-Betweenness-Centrality
 python -m venv .venv
 .venv\Scripts\activate            # Linux and macOS: source .venv/bin/activate
 pip install -r requirements.txt
