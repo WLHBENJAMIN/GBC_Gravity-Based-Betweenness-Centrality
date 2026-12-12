@@ -406,4 +406,4 @@ GitHub also reads [`CITATION.cff`](CITATION.cff) and shows a "Cite this reposito
 
 Linghao Wang gratefully acknowledges the support of the Tan Cheng Siong Research Scholarship. The dual-graph construction follows [momepy](https://github.com/pysal/momepy) (Fleischmann, 2019), and the angle helper is adapted from [cityseer](https://github.com/benchmark-urbanism/cityseer-api). The betweenness algorithm builds on Brandes (2001, 2008), the node-weight accumulation in Urban Network Analysis (Sevtsuk & Mekonnen, 2012), and helper functions from [NetworkX](https://networkx.org/).
 
-**Contact:** Linghao Wang (Department of Architecture, National University of Singapore). Corresponding author: Rui Ma (School of Management, Zhengzhou University, ruima@zzu.edu.cn). Questions and bug reports are welcome through [GitHub Issues](../../issues).
+**Contact:** Linghao Wang (Department of Architecture, National University of Singapore), e0998127@u.nus.edu.
