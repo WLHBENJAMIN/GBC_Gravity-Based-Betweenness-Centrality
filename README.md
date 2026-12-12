@@ -383,4 +383,8 @@ Linghao Wang gratefully acknowledges the support of the Tan Cheng Siong Research
 
 ## Contact
 
+<<<<<<< HEAD
 For questions about the paper, contact the corresponding author, Rui Ma (ruima@zzu.edu.cn), School of Management, Zhengzhou University. For questions about the code, please [open an issue](https://github.com/WLHBENJAMIN/Gravity-Based-Betweenness-Centrality/issues).
+=======
+**Contact:** Linghao Wang (Department of Architecture, National University of Singapore), e0998127@u.nus.edu.
+>>>>>>> fac84e894a02e88789c695d0b67c27df549b84cf
