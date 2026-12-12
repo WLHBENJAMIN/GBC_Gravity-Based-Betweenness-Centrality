@@ -379,6 +379,8 @@ The code is released under the [MIT License](LICENSE). The data in `data/` and t
 
 ## Acknowledgements
 
-Linghao Wang gratefully acknowledges the support of the Tan Cheng Siong Research Scholarship. The dual-graph construction follows [momepy](https://github.com/pysal/momepy), and the angle helper is adapted from [cityseer](https://github.com/benchmark-urbanism/cityseer-api).
+Linghao Wang gratefully acknowledges the support of the Tan Cheng Siong Research Scholarship.
 
-**Contact:** Linghao Wang (Department of Architecture, National University of Singapore), e0998127@u.nus.edu.
+## Contact 
+
+Linghao Wang (Department of Architecture, National University of Singapore), e0998127@u.nus.edu.
