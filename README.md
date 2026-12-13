@@ -350,7 +350,7 @@ jupyter lab                       # open the notebooks in codes/
 
 ## Data
 
-- **Study area:** Beijing inside the 4th Ring Road (about 302 km²), 14,539 street segments.
+- **Study area:** Beijing inside the 4th Ring Road, 14,539 street segments.
 - **Activity intensity:** Baidu heatmap, hourly, 16 May 2024 (weekday) and 18 May 2024 (weekend).
 - **Social media evaluation:** Dianping review counts and ratings of 68,310 POIs in six categories.
 - **Controls and origins:** Amap POIs, GABLE buildings (FAR, GCR), WorldPop population, OpenStreetMap streets (depth), and metro and bus station locations.
