@@ -56,7 +56,7 @@ def _accumulate_attribute_subset(G, betweenness, S, P, sigma, s, D_a, s_attr, at
         if w in target_set:
             # Get the target attribute and compute the decay coefficient
             attr_t = G.nodes[w][attribute_t] if attribute_t is not None else 1
-            dist_st = D_a[w]  # use angular distance for the decay term
+            dist_st = D_m[w]  # use metric distance for the decay term
             coeff = ((s_attr * attr_t) / dist_st + delta[w]) / sigma[w]
         else:
             coeff = delta[w] / sigma[w]
