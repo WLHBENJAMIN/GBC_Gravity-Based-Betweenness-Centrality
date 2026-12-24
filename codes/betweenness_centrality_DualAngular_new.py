@@ -48,7 +48,7 @@ def _single_source_dijkstra_path_basic_radius_EdgeMultiweight(G, s, weight_m, we
                     heappush(Q, (vw_dist_a, vw_dist_m, next(_count), v, w))
                     sigma[w] = 0.0
                     P[w] = [v] # the situation of more than one shortest predecessor
-            elif vw_dist_a == seen[w]:
+            elif w not in D_a and vw_dist_a == seen[w]:  # equally short path
                 sigma[w] += sigma[v]
                 P[w].append(v)
 
