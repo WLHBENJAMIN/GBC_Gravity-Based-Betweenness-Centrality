@@ -33,7 +33,7 @@ def _generate_dual(graph, gdf_network, fields, angular, metric):
         if sw.cardinalities[i] > 0:
             for n in sw.neighbors[i]:
                 start = index
-                end = n
+                end = gdf_network.index[n]
                 p0 = row.geometry.coords[0]
                 p1 = row.geometry.coords[-1]
                 geom = gdf_network.geometry.iloc[n]
